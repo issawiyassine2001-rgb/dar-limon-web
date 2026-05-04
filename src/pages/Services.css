@@ -1,0 +1,102 @@
+/* Inherits .section-padding, .container, .text-center, .bg-light from Home.css (or global) */
+
+.page-header {
+  padding: 10rem 2rem 5rem;
+  background-color: var(--color-primary-dark);
+  color: var(--color-white);
+}
+
+.page-header h1 {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+  color: var(--color-white);
+}
+
+.page-header p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+.service-section {
+  overflow: hidden;
+}
+
+.service-content {
+  display: flex;
+  align-items: center;
+  gap: 4rem;
+}
+
+.service-content.row-reverse {
+  flex-direction: row-reverse;
+}
+
+.service-image {
+  flex: 1;
+  position: relative;
+}
+
+.service-image img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+  object-fit: cover;
+  aspect-ratio: 4/3;
+}
+
+.service-text {
+  flex: 1;
+}
+
+.service-text h2 {
+  font-size: 2.5rem;
+  color: var(--color-primary-dark);
+  margin-bottom: 1.5rem;
+}
+
+.service-text p {
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+  color: var(--color-text-muted);
+}
+
+.service-text ul {
+  margin-bottom: 2rem;
+}
+
+.service-text li {
+  position: relative;
+  padding-left: 1.5rem;
+  margin-bottom: 0.8rem;
+  color: var(--color-text-main);
+  font-weight: 500;
+}
+
+.service-text li::before {
+  content: '🌿';
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-size: 0.9rem;
+}
+
+@media screen and (max-width: 992px) {
+  .service-content,
+  .service-content.row-reverse {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .service-text li {
+    text-align: left;
+    display: inline-block;
+    width: 100%;
+    max-width: 400px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .page-header h1 {
+    font-size: 2.5rem;
+  }
+}
